@@ -132,7 +132,7 @@
 <table width="100%">
   <thead>
     <tr>
-      <th align="left" width="28%">Area</th>
+      <th align="left" width="28%">Area<img src="assets/col-spacer.png" width="854" height="1" alt=""></th>
       <th align="left" width="72%">Details</th>
     </tr>
   </thead>
