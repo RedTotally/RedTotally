@@ -15,7 +15,6 @@
   <a href="https://www.linkedin.com/in/rickyred/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" height="28"></a>
   <a href="https://x.com/TheTotallyRed"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge#gh-light-mode-only" alt="X" height="28"><img src="https://img.shields.io/badge/X-30363d?style=for-the-badge#gh-dark-mode-only" alt="X" height="28"></a>
   <a href="https://buymeacoffee.com/thered"><img src="https://img.shields.io/badge/Donate-ff69b4?style=for-the-badge" alt="Donate" height="28"></a>
-  <img src="https://img.shields.io/badge/VIEWS_0-111111?style=for-the-badge#gh-light-mode-only" alt="Profile views" height="28"><img src="https://img.shields.io/badge/VIEWS_0-30363d?style=for-the-badge#gh-dark-mode-only" alt="Profile views" height="28">
 </p>
 
 
@@ -172,11 +171,11 @@
 <h3 align="center">Tech Stack</h3>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,py,pytorch,nextjs,react,tailwind,firebase&amp;theme=light#gh-light-mode-only" alt="Tech stack">
-  <img src="https://skillicons.dev/icons?i=ts,py,pytorch,nextjs,react,tailwind,firebase&amp;theme=dark#gh-dark-mode-only" alt="Tech stack">
+  <img src="assets/tech-stack-1-light.svg#gh-light-mode-only" alt="TypeScript, Python, PyTorch, Next.js, React, Tailwind CSS, Firebase">
+  <img src="assets/tech-stack-1-dark.svg#gh-dark-mode-only" alt="TypeScript, Python, PyTorch, Next.js, React, Tailwind CSS, Firebase">
   <br>
-  <img src="https://skillicons.dev/icons?i=supabase,blender,ai,ps,pr,ae&amp;theme=light#gh-light-mode-only" alt="Tech stack">
-  <img src="https://skillicons.dev/icons?i=supabase,blender,ai,ps,pr,ae&amp;theme=dark#gh-dark-mode-only" alt="Tech stack">
+  <img src="assets/tech-stack-2-light.svg#gh-light-mode-only" alt="Supabase, Blender, Adobe Illustrator, Adobe Photoshop, Adobe Premiere Pro, Adobe After Effects">
+  <img src="assets/tech-stack-2-dark.svg#gh-dark-mode-only" alt="Supabase, Blender, Adobe Illustrator, Adobe Photoshop, Adobe Premiere Pro, Adobe After Effects">
 </div>
 
 ---
