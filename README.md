@@ -10,10 +10,10 @@
   <img src="assets/name-dark.png#gh-dark-mode-only" alt="Ricky (Red or TheRed, my internet names)" width="313" height="18" align="top">
 </p>
 <p align="center">
-  <a href="https://rickychan.site/"><img src="assets/badge-website-light.svg#gh-light-mode-only" alt="Website" height="28"><img src="assets/badge-website-dark.svg#gh-dark-mode-only" alt="Website" height="28"></a>
-  <a href="https://rickychan.site/cv.pdf"><img src="assets/badge-cv-light.svg#gh-light-mode-only" alt="CV" height="28"><img src="assets/badge-cv-dark.svg#gh-dark-mode-only" alt="CV" height="28"></a>
+  <a href="https://rickychan.site/#gh-light-mode-only"><img src="assets/badge-website-light.svg" alt="Website" height="28"></a><a href="https://rickychan.site/#gh-dark-mode-only"><img src="assets/badge-website-dark.svg" alt="Website" height="28"></a>
+  <a href="https://rickychan.site/cv.pdf#gh-light-mode-only"><img src="assets/badge-cv-light.svg" alt="CV" height="28"></a><a href="https://rickychan.site/cv.pdf#gh-dark-mode-only"><img src="assets/badge-cv-dark.svg" alt="CV" height="28"></a>
   <a href="https://www.linkedin.com/in/rickyred/"><img src="assets/badge-linkedin.svg" alt="LinkedIn" height="28"></a>
-  <a href="https://x.com/TheTotallyRed"><img src="assets/badge-x-light.svg#gh-light-mode-only" alt="X" height="28"><img src="assets/badge-x-dark.svg#gh-dark-mode-only" alt="X" height="28"></a>
+  <a href="https://x.com/TheTotallyRed#gh-light-mode-only"><img src="assets/badge-x-light.svg" alt="X" height="28"></a><a href="https://x.com/TheTotallyRed#gh-dark-mode-only"><img src="assets/badge-x-dark.svg" alt="X" height="28"></a>
   <a href="https://buymeacoffee.com/thered"><img src="assets/badge-donate.svg" alt="Donate" height="28"></a>
 </p>
 
