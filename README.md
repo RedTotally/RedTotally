@@ -2,19 +2,19 @@
   <img src="assets/banner.jpg" width="100%" alt="Hi, I'm Ricky Chan">
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2000&amp;pause=1200&amp;color=24292F&amp;center=true&amp;vCenter=true&amp;widthSpeed=true&amp;width=330&amp;height=32&amp;lines=Tech%2FBusiness%3BMachine+Learning%3BFull+Stack+Development%3BDigital+Marketing%3B3D+Modeling%3BGraphic+Design%3BVideo+Editing#gh-light-mode-only" alt="Tech/Business, Machine Learning, Full Stack Development, Digital Marketing, 3D Modeling, Graphic Design, Video Editing">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;duration=2000&amp;pause=1200&amp;color=E6EDF3&amp;center=true&amp;vCenter=true&amp;widthSpeed=true&amp;width=330&amp;height=32&amp;lines=Tech%2FBusiness%3BMachine+Learning%3BFull+Stack+Development%3BDigital+Marketing%3B3D+Modeling%3BGraphic+Design%3BVideo+Editing#gh-dark-mode-only" alt="Tech/Business, Machine Learning, Full Stack Development, Digital Marketing, 3D Modeling, Graphic Design, Video Editing">
+  <img src="assets/typing-light.svg#gh-light-mode-only" alt="Tech/Business, Machine Learning, Full Stack Development, Digital Marketing, 3D Modeling, Graphic Design, Video Editing" width="330" height="32">
+  <img src="assets/typing-dark.svg#gh-dark-mode-only" alt="Tech/Business, Machine Learning, Full Stack Development, Digital Marketing, 3D Modeling, Graphic Design, Video Editing" width="330" height="32">
 </p>
 <p align="center">
   <img src="assets/name-light.png#gh-light-mode-only" alt="Ricky (Red or TheRed, my internet names)" width="313" height="18" align="top">
   <img src="assets/name-dark.png#gh-dark-mode-only" alt="Ricky (Red or TheRed, my internet names)" width="313" height="18" align="top">
 </p>
 <p align="center">
-  <a href="https://rickychan.site/"><img src="https://img.shields.io/badge/Website-111111?style=for-the-badge#gh-light-mode-only" alt="Website" height="28"><img src="https://img.shields.io/badge/Website-30363d?style=for-the-badge#gh-dark-mode-only" alt="Website" height="28"></a>
-  <a href="https://rickychan.site/cv.pdf"><img src="https://img.shields.io/badge/CV-111111?style=for-the-badge#gh-light-mode-only" alt="CV" height="28"><img src="https://img.shields.io/badge/CV-30363d?style=for-the-badge#gh-dark-mode-only" alt="CV" height="28"></a>
-  <a href="https://www.linkedin.com/in/rickyred/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" height="28"></a>
-  <a href="https://x.com/TheTotallyRed"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge#gh-light-mode-only" alt="X" height="28"><img src="https://img.shields.io/badge/X-30363d?style=for-the-badge#gh-dark-mode-only" alt="X" height="28"></a>
-  <a href="https://buymeacoffee.com/thered"><img src="https://img.shields.io/badge/Donate-ff69b4?style=for-the-badge" alt="Donate" height="28"></a>
+  <a href="https://rickychan.site/"><img src="assets/badge-website-light.svg#gh-light-mode-only" alt="Website" height="28"><img src="assets/badge-website-dark.svg#gh-dark-mode-only" alt="Website" height="28"></a>
+  <a href="https://rickychan.site/cv.pdf"><img src="assets/badge-cv-light.svg#gh-light-mode-only" alt="CV" height="28"><img src="assets/badge-cv-dark.svg#gh-dark-mode-only" alt="CV" height="28"></a>
+  <a href="https://www.linkedin.com/in/rickyred/"><img src="assets/badge-linkedin.svg" alt="LinkedIn" height="28"></a>
+  <a href="https://x.com/TheTotallyRed"><img src="assets/badge-x-light.svg#gh-light-mode-only" alt="X" height="28"><img src="assets/badge-x-dark.svg#gh-dark-mode-only" alt="X" height="28"></a>
+  <a href="https://buymeacoffee.com/thered"><img src="assets/badge-donate.svg" alt="Donate" height="28"></a>
 </p>
 
 
