@@ -28,6 +28,7 @@ jobs:
           plugin_isocalendar_duration: full-year
 
       - name: Languages
+        if: ${{ secrets.METRICS_TOKEN != '' }}
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN || github.token }}
